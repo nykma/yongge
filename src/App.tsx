@@ -1,4 +1,4 @@
-import { useState, useMemo, ChangeEvent } from 'react';
+import { useState, useMemo, type ChangeEvent } from 'react';
 import './App.css';
 
 // Define the structure for a single metric with a time period
